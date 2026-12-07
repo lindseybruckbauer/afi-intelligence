@@ -8,102 +8,103 @@
 
 | Role / Office | Action / Function | Conditions or Limits | Source AFI | Section |
 |---|---|---|---|---|
-| Appropriate Tier Waiver Approval Authority | Approve waiver requests for tiered compliance items | Requests submitted through chain of command | AFGM 2026-36-2033 | Waiver guidance |
-| AFGM OPR | Approve waiver requests for non-tiered compliance items | Alternate path when not a tiered item | AFGM 2026-36-2033 | Waiver guidance |
-| The AF (Department of the Air Force) | Approve pre-accession requests for accommodation of religious practices | Unless accommodation adversely affects military necessity (unit readiness, individual readiness, unit cohesion, good order, discipline, health, and/or safety); IAW DAFI 52-201 | AFGM 2026-36-2033 | Religious accommodation |
-| Applicant's Attending Physician + Waiver Authority | Provide written approval for postpartum members to participate in physical requirements (including fitness assessment) prior to 6 months postpartum | Member must sign contractual statement IAW DAFMAN 36-2032; physician provides written approval, waiver authority concurs | AFGM 2026-36-2033 | Postpartum training |
-| Appropriate Tier Waiver Authority | Approve waiver requests for tiered compliance items | Requests submitted through chain of command | AFI 36-1301 | Waiver guidance |
-| Requestor's Commander | Approve waiver requests for non-tiered compliance items | Alternate path for non-tiered items | AFI 36-1301 | Waiver guidance |
-| Appropriate Senior Level Official within the Command | Approve position and tenure waivers for key leadership positions (other than those in para 1.4.4) | Excludes PEO/DPEO/ACAT I PM/DPM/ACAT II PM positions | AFI 36-1301 | Key leadership positions |
-| Service Acquisition Executive (SAE) | Approve selection of PEO, DPEO, ACAT I PM, ACAT I DPM, and ACAT II PM | Specific to Acquisition and Business Systems categories | AFI 36-1301 | 1.4.4 (approx.) |
-| Hiring Authority | Retain final selection approval authority for key leadership positions not identified in paragraph 1.4.4 | Covers all other key leadership positions in AFI | AFI 36-1301 | 1.4.5 (approx.) |
-| Service Acquisition Executive (SAE) | Approve all position waivers for PEO, DPEO, PM/DPM of ACAT I programs, and PM for ACAT II programs | Specific acquisition leadership positions only | AFI 36-1301 | Position waivers |
-| Appropriate Senior Level Official within the Command | Approve position waivers for all other key leadership positions (non-SAE scope) | Must provide copy of approved waiver to SAF/AQH | AFI 36-1301 | Position waivers |
-| Service Acquisition Executive (SAE) | Approve waiver to release individual from tenure agreement before it ends | If warranted; case-by-case determination | AFI 36-1301 | 1.7.2 (approx.) |
-| Service Acquisition Executive (SAE) | Approve all tenure waivers for PEO, DPEO, PM/DPM of ACAT I programs, and PM for ACAT II programs | Specific acquisition leadership positions only | AFI 36-1301 | Tenure waivers |
-| Appropriate Tier Waiver Approval Authority | Approve waiver requests for tiered compliance items | Requests submitted through chain of command | AFI 36-2109 | Waiver guidance |
-| CMSAF | Approve waiver requests for non-tiered compliance items | Alternate path through chain of command for non-tiered items | AFI 36-2109 | Waiver guidance |
-| 12 Outstanding Airmen of the Year (12 OAY) | Bring spouse, family member, or one person of their choosing | Each 12 OAY is authorized | AFI 36-2109 | 12 OAY provisions |
-| Appropriate Tier Waiver Approval Authority | Approve waiver requests for tiered compliance items | Requests submitted through chain of command | AFI 36-2113 | Waiver guidance |
-| Requestor's Commander | Approve waiver requests for non-tiered compliance items | Alternate path for non-tiered items | AFI 36-2113 | Waiver guidance |
-| [Unnamed authority — see Gap] | Approve RegAF requests to serve beyond four years in the 8F000 SDI | RegAF members only | AFI 36-2113 | 2.1.13 (approx.) |
-| [Unnamed authority — see Gap] | Approve RegAF applications for members currently serving in another SDI | RegAF members only | AFI 36-2113 | 2.1.14 (approx.) |
-| WG/CC or equivalent | Approve over-grade requests during rotation | Must be under FY manning policy in effect at time; requires recommendation by CCM and approval authority | AFI 36-2113 | 6.4.7 |
-| AFPC/DP2OSS | Waive codes to facilitate needs of the Air Force | Discretionary to meet AF needs | AFI 36-2113 | 6.8.3 |
-| Appropriate Tier Waiver Approval Authority | Approve waiver requests for tiered compliance items | Requests submitted through chain of command | AFI 36-2122 | Waiver guidance |
-| AFPC/DPM | Make final decision on non-tiered compliance item waivers | Requests staffed through applicable MAJCOM | AFI 36-2122 | Waiver guidance |
-| Appropriate Tier Waiver Approval Authority | Approve waiver requests for tiered compliance items | Requests submitted through chain of command | AFI 36-2129 | Waiver guidance |
-| Publication OPR | Approve waiver requests for non-tiered compliance items | Alternate path for non-tiered items | AFI 36-2129 | Waiver guidance |
-| Appropriate Tier Waiver Approval Authority | Approve waiver requests for tiered compliance items | Requests submitted through chain of command | AFI 36-2135 | Waiver guidance |
-| AFPC/DP3AM | Approve non-tiered compliance item waivers | Requests routed through applicable MAJCOM | AFI 36-2135 | Waiver guidance |
-| AFPC/DPPSP (with AF/A1P concurrence) | Approve non-tiered waiver requests for RegAF members | AF/REP and NGB/A1P concurrence for ARC as applicable | AFI 36-2406 | Waiver guidance |
-| Wing Commander or equivalent | Make final approval/disapproval on requests when approval authority recommends disapproval | Delegable no lower than deputy wing commander or equivalent; approval authority must provide justification | AFI 36-2406 | Escalation on disapproval |
-| AFPC/DPPSP | Serve as approval authority for RegAF members for courses requesting consideration for non-rated periods of supervision | RegAF members only | AFI 36-2406 | 1.4.11 area |
-| ARPC/DPTSE | Serve as approval authority for ARC members for courses requesting consideration for non-rated periods of supervision | ARC members only | AFI 36-2406 | 1.4.11 area |
-| Approval Authority (for criminal conviction comment waivers) | Approve waivers of mandatory comments for specific criminal convictions | Must issue written finding that mandatory comments are not in best interests of AF and would unduly harm ratee; decision is final and not appealable | AFI 36-2406 | 1.8.1.1.1.3.1 area |
-| Referral Reviewer | Grant extension of time for ratee rebuttal | When ratee needs additional time (e.g., ADC unavailability or rebuttal returned for exceeding 10 pages) | AFI 36-2406 | Rebuttal process |
+| Appropriate Tier Waiver Approval Authority | Approve waiver requests submitted through chain of command | Tiered compliance items only | AFGM 2026-36-2033 | Waiver guidance |
+| AFGM OPR | Approve waiver requests for non-tiered compliance items | Only when not routed to tier waiver authority | AFGM 2026-36-2033 | Waiver guidance |
+| The Air Force (AF) | Approve pre-accession requests for accommodation of religious practices | Unless accommodation adversely affects military necessity (unit readiness, individual readiness, unit cohesion, good order, discipline, health, and/or safety); IAW DAFI 52-201 | AFGM 2026-36-2033 | Religious accommodation |
+| Waiver Authority | Concur with attending physician's written approval for postpartum members to participate in training prior to 6 months postpartum | Member must sign contractual statement IAW DAFMAN 36-2032; attending physician must provide written approval first | AFGM 2026-36-2033 | Postpartum training |
+| Appropriate Tier Waiver Authority | Approve waiver requests submitted through chain of command | Tiered compliance items | AFI 36-1301 | Waiver guidance |
+| Requestor's Commander | Approve waiver requests for non-tiered compliance items | Non-tiered items only; alternative to tier waiver authority | AFI 36-1301 | Waiver guidance |
+| Appropriate Senior Level Official (within command) | Approve position and tenure waivers for key leadership positions | All key leadership positions NOT identified in paragraph 1.4.4 | AFI 36-1301 | 1.4.5 / 1.7.2 |
+| Service Acquisition Executive (SAE) | Approve selection of PEO, Deputy PEO, ACAT I PM, ACAT I Deputy PM, and ACAT II PMs | Limited to specified acquisition leadership positions | AFI 36-1301 | 1.4.4 |
+| Hiring Authority | Retain final selection approval authority for key leadership positions | All key leadership positions not identified in paragraph 1.4.4 | AFI 36-1301 | 1.4.5 |
+| Service Acquisition Executive (SAE) | Approve all position waivers for PEO, Deputy PEO, ACAT I PM/Deputy PM, and ACAT II PMs | Limited to specified acquisition program positions | AFI 36-1301 | Position waivers |
+| Appropriate Senior Level Official (within command) | Approve position waivers for other key leadership positions and provide copy to SAF/AQH | Must provide copy of approved waiver to SAF/AQH | AFI 36-1301 | Position waivers |
+| Service Acquisition Executive (SAE) | Approve waiver to release individual from tenure agreement before it ends | Only if warranted | AFI 36-1301 | 1.7.2 |
+| Service Acquisition Executive (SAE) | Approve all tenure waivers for PEO, Deputy PEO, ACAT I PM/Deputy PM, and ACAT II PMs | Limited to specified acquisition program positions | AFI 36-1301 | 1.7.2.1 |
+| Appropriate Tier Waiver Approval Authority | Approve waiver requests submitted through chain of command | Tiered compliance items | AFI 36-2109 | Waiver guidance |
+| CMSAF | Approve waiver requests for non-tiered compliance items | Requests routed through chain of command; non-tiered items only | AFI 36-2109 | Waiver guidance |
+| 12 Outstanding Airmen of the Year (12 OAY) | Bring spouse, family member, or one person of their choosing | One person authorized | AFI 36-2109 | OAY provisions |
+| Appropriate Tier Waiver Approval Authority | Approve waiver requests submitted through chain of command | Tiered compliance items | AFI 36-2113 | Waiver guidance |
+| Requestor's Commander | Approve waiver requests for non-tiered compliance items | Non-tiered items only | AFI 36-2113 | Waiver guidance |
+| [Unnamed authority — see context of 2.1.13] | Approve RegAF requests to serve beyond four years in the 8F000 SDI | RegAF members only | AFI 36-2113 | 2.1.13 |
+| [Unnamed authority — see context of 2.1.14] | Approve RegAF applications for members currently serving in another SDI | RegAF members only | AFI 36-2113 | 2.1.14 |
+| WG/CC or equivalent | Approve over-grade requests during rotation | Must have recommendation by CCM and approval authority; subject to FY manning policy in effect | AFI 36-2113 | 6.4.7 |
+| AFPC/DP2OSS | Waive codes to facilitate needs of the Air Force | At discretion of AFPC/DP2OSS | AFI 36-2113 | 6.8.3 |
+| Appropriate Tier Waiver Approval Authority | Approve waiver requests submitted through chain of command | Tiered compliance items | AFI 36-2122 | Waiver guidance |
+| AFPC/DPM | Make final decision on non-tiered compliance item waivers | Requests must be staffed through applicable MAJCOM | AFI 36-2122 | Waiver guidance |
+| Appropriate Tier Waiver Approval Authority | Approve waiver requests submitted through chain of command | Tiered compliance items | AFI 36-2129 | Waiver guidance |
+| Publication OPR | Approve waiver requests for non-tiered compliance items | Non-tiered items only | AFI 36-2129 | Waiver guidance |
+| Appropriate Tier Waiver Approval Authority | Approve waiver requests submitted through chain of command | Tiered compliance items | AFI 36-2135 | Waiver guidance |
+| AFPC/DP3AM | Approve non-tiered compliance item waivers | Requests must be routed through applicable MAJCOM | AFI 36-2135 | Waiver guidance |
+| Appropriate Tier Waiver Authority | Approve waiver requests submitted through chain of command | Tiered compliance items | AFI 36-2406 | Waiver guidance |
+| AFPC/DPPSP | Approve non-tiered waiver requests (RegAF) | Requires concurrence of AF/A1P (or AF/REP and NGB/A1P as applicable) | AFI 36-2406 | Waiver guidance |
+| Wing Commander or equivalent | Make final approval/disapproval on requests when approval authority recommends disapproval | Delegable no lower than deputy wing commander or equivalent; approval authority must provide justification | AFI 36-2406 | Escalation provision |
+| AFPC/DPPSP | Serve as approval authority for RegAF courses requesting consideration for non-rated periods of supervision | RegAF members only | AFI 36-2406 | 1.4.11 |
+| ARPC/DPTSE | Serve as approval authority for ARC courses requesting consideration for non-rated periods of supervision | ARC members only | AFI 36-2406 | 1.4.11 |
+| Approval Authority (waiver — criminal conviction comments) | Approve waiver of mandatory comments for specific criminal convictions | Must issue written finding that mandatory comments are not in best interests of AF and would unduly harm ratee; decision is final and not appealable | AFI 36-2406 | 1.8.1.1.1.3.1 |
+| Referral Reviewer | Grant extension of time for ratee rebuttal | Only when ratee needs additional time (e.g., ADC non-availability, rebuttal returned for exceeding 10 pages) (T-1) | AFI 36-2406 | Rebuttal process |
 | Ratee | Grant access to completed evaluation forms | At ratee's discretion | AFI 36-2406 | 2.9.3 |
-| Rater or HLR | Use stratification statement from someone between rater and HLR | Only when the stratification comes from an intermediate level between rater and HLR | AFI 36-2406 | 3.15.6.7.2 |
-| AFELM/CC (on G-series orders) | Sign ALQ evaluations in lieu of forced distributor | Joint agencies only; exception applies when forced distributor signs the MEL | AFI 36-2406 | 4.12.5.4 |
-| AFPC MLR Office | Approve exceptions to maintain integrity in the Officer Evaluation System | To ensure fair and proper consideration for all affected officers | AFI 36-2406 | MLR process |
-| AFPC MLR Office | Approve changes to evaluation records up to one duty day prior to central selection board | Extreme circumstances only; case-by-case basis | AFI 36-2406 | MLR/board prep |
-| ARPC/PB | Approve changes to evaluation records up to one duty day prior to central selection board | Extreme circumstances only; case-by-case basis (ARC members) | AFI 36-2406 | Board prep (ARC) |
-| ERAB (Evaluation Review Appeals Board) | Modify evaluations that differ from the applicant's request | May take corrective action different from what applicant requested (e.g., correct date vs. void report) | AFI 36-2406 | 10.2.4 |
-| AFPC or ARPC | Make corrections to digitally signed evaluations after transmission | Only AFPC or ARPC authorized once evaluation has been transmitted | AFI 36-2406 | Minor Errors |
-| CSAF | Approve exceptions to evaluation system rules | General authority; HAF Deputy Chief of Staff, Personnel may exercise similar authority for general officer management | AFI 36-2406 | General exceptions |
-| HAF Deputy Chief of Staff, Personnel | Approve exceptions to evaluation system rules for general officer management cases | Limited to cases involving management levels of general officers | AFI 36-2406 | General exceptions |
-| Proponent (of regulation) | Approve exceptions to the regulation | Must be consistent with controlling law and regulation | AFJI 31-304 | Regulatory exceptions |
-| Proponent | Delegate approval authority for exceptions | Delegation in writing only; to division chief within proponent agency at grade of colonel or civilian equivalent | AFJI 31-304 | Regulatory exceptions |
-| EPW's Command (with military medical authority advice) | Transfer injured, sick, and wounded EPWs to other commands | With advice of military medical authority | AFJI 31-304 | EPW management |
-| SB Chair | Approve meeting minutes/decision sheet; call upon additional attendees/SMEs | Retains authority over all SB permanent voting membership changes | DAFI 31-118 | 3.3.5.2.2.2 area |
-| SB Chair | Retain authority over all SB permanent voting membership changes | None stated | DAFI 31-118 | SB governance |
-| Security Forces (SF) | Enforce aspects of federal law not covered by the UCMJ | Law enforcement authority | DAFI 31-118 | 3.1.2.1 |
-| SFEC Chair | Approve meeting minutes/decision sheet and call upon other attendees/SMEs | None stated | DAFI 31-118 | SFEC governance |
-| SWG Chair | Retain authority over all SWG permanent voting membership changes | None stated | DAFI 31-118 | SWG governance |
-| SFTWG Chair | Retain authority over all SFTWG permanent voting membership changes | None stated | DAFI 31-118 | SFTWG governance |
-| EWG Chair | Retain authority over all EWG permanent voting membership changes | None stated | DAFI 31-118 | EWG governance |
-| HQ AF/A4S/CFM, Security (Law Enforcement) | Process and coordinate waivers where waiver authority is not otherwise defined | Catch-all for undefined waiver authorities in DAFI 31-118 | DAFI 31-118 | Waiver policy |
-| HQ AF/A4S/CFM, Security (Law Enforcement) | Serve as approval authority for AFCS GS-0083 waivers | Specific to civilian GS-0083 series | DAFI 31-118 | Training waivers |
+| Rater or HLR | Use stratification statement from someone between rater and HLR | Only when stratification comes from someone in that intermediate position | AFI 36-2406 | 3.15.6.7.2 |
+| AFELM/CC (joint agencies, on G-series orders) | Sign ALQ evaluations in lieu of forced distributor | Only in joint agencies; only when forced distributor signs the MEL (T-1) | AFI 36-2406 | 4.12.5.4 |
+| AFPC MLR Office | Approve exceptions to maintain integrity in Officer Evaluation System | To ensure fair and proper consideration for all affected officers | AFI 36-2406 | MLR provisions |
+| AFPC MLR Office | Approve changes to records up to one duty day prior to central selection board | Extreme circumstances only; case-by-case basis | AFI 36-2406 | MLR provisions |
+| ARPC/PB | Approve changes to records up to one duty day prior to central selection board | Extreme circumstances only; case-by-case basis | AFI 36-2406 | ARC provisions |
+| ERAB | Modify evaluations that differ from applicant's request | May direct different corrective action than what applicant requested (e.g., correct date vs. void report) | AFI 36-2406 | 10.2.4 |
+| AFPC or ARPC | Make corrections to digitally signed evaluations after transmission | Only AFPC/ARPC authorized once evaluation has been transmitted | AFI 36-2406 | Minor Errors |
+| CSAF | Approve exceptions to evaluation system rules | General authority; HAF Deputy Chief of Staff, Personnel may exercise similar authority for general officer management | AFI 36-2406 | Exceptions |
+| HAF Deputy Chief of Staff, Personnel | Approve exceptions to evaluation system rules for general officer management cases | Only for cases involving management levels of general officers | AFI 36-2406 | Exceptions |
+| Proponent (AFJI 31-304) | Approve exceptions to the regulation | Must be consistent with controlling law and regulation | AFJI 31-304 | Proponent authority |
+| Proponent (AFJI 31-304) | Delegate approval authority for exceptions | Must be in writing; delegable to division chief (grade of colonel or civilian equivalent) within proponent agency only | AFJI 31-304 | Proponent authority |
+| EPW's Command | Transfer injured, sick, and wounded EPWs to other commands | With advice of military medical authority | AFJI 31-304 | EPW transfer |
+| [SB Chair — implied Installation Commander or designee] | Approve meeting minutes/decision sheet; call upon additional attendees/SMEs as necessary | — | DAFI 31-118 | 3.3.5.2.2.2 |
+| Security Forces (SF) | Enforce aspects of federal law not covered by the UCMJ | Authority extends beyond UCMJ enforcement | DAFI 31-118 | 3.1.2.1 |
+| SB Chair | Retain authority over all SB permanent voting membership changes | — | DAFI 31-118 | SB governance |
+| SFEC Chair | Approve meeting minutes/decision sheet; call upon other attendees/SMEs as necessary | — | DAFI 31-118 | SFEC governance |
+| SWG Chair | Retain authority over all SWG permanent voting membership changes | — | DAFI 31-118 | SWG governance |
+| SFTWG Chair | Retain authority over all SFTWG permanent voting membership changes | — | DAFI 31-118 | SFTWG governance |
+| EWG Chair | Retain authority over all EWG permanent voting membership changes | — | DAFI 31-118 | EWG governance |
+| HQ AF/A4S/CFM, Security (Law Enforcement) | Serve as waiver authority for policies where waiver authority is not otherwise defined | Catch-all for undefined waiver authorities within DAFI 31-118 | DAFI 31-118 | Waiver guidance |
+| HQ AF/A4S/CFM, Security (Law Enforcement) | Serve as approval authority for AFCS GS-0083 | — | DAFI 31-118 | Classification |
 | Civilian Defender | Take the Physical Abilities Test (PAT) twice | Second PAT must be accomplished within 90 days of original test date | DAFI 31-118 | PAT requirements |
-| Appropriate Tier Waiver Approval Authority | Approve waiver requests for tiered compliance items | Requests submitted through chain of command | DAFI 31-126 | Waiver guidance |
-| Requestor's Commander | Approve waiver requests for non-tiered compliance items | Alternate path for non-tiered items | DAFI 31-126 | Waiver guidance |
-| CCB Chairperson (or designated representative) | Approve or disapprove actions of the CCB | Only the CCB Chairperson or designated representative has this authority | DAFI 31-126 | CCB governance |
-| Attending Veterinarian | Euthanize MWD without prior consultation with DoD MWD VS personnel | Only when MWD is experiencing undue suffering with poor prognosis for return to duty (T-0) | DAFI 31-126 | MWD care |
+| Appropriate Tier Waiver Approval Authority | Approve waiver requests submitted through chain of command | Tiered compliance items | DAFI 31-126 | Waiver guidance |
+| Requestor's Commander | Approve waiver requests for non-tiered compliance items | Non-tiered items only | DAFI 31-126 | Waiver guidance |
+| CCB Chairperson (or designated representative) | Approve or disapprove the actions of the CCB | Only the CCB Chairperson or designated representative has this authority | DAFI 31-126 | CCB governance |
+| Attending Veterinarian | Euthanize MWD without prior consultation with DoD MWD VS personnel | Only when MWD is experiencing undue suffering with poor prognosis for return to duty (T-0) | DAFI 31-126 | MWD welfare |
 
 ---
 
 # PART 2 — CONFLICTING OR AMBIGUOUS AUTHORITIES
 
-- **Non-tiered waiver approval authority is inconsistently assigned across publications.** Multiple different offices/roles are designated as the approval authority for non-tiered compliance item waivers depending on the publication: requestor's commander (AFI 36-1301, AFI 36-2113, DAFI 31-126), AFGM OPR (AFGM 2026-36-2033), CMSAF (AFI 36-2109), AFPC/DPM (AFI 36-2122), publication OPR (AFI 36-2129), AFPC/DP3AM (AFI 36-2135), and AFPC/DPPSP (AFI 36-2406). While these may reflect domain-specific delegation, there is no overarching framework reconciling these different routing paths. — See AFGM 2026-36-2033 vs AFI 36-1301 vs AFI 36-2109 vs AFI 36-2113 vs AFI 36-2122 vs AFI 36-2129 vs AFI 36-2135 vs AFI 36-2406 vs DAFI 31-126
+- **Non-tiered waiver approval authority is inconsistently assigned across publications.** In AFI 36-1301 and DAFI 31-126, the requestor's **commander** is the approval authority for non-tiered items. In AFGM 2026-36-2033, it is the **AFGM OPR**. In AFI 36-2109, it is the **CMSAF**. In AFI 36-2129, it is the **publication OPR**. In AFI 36-2122, it is **AFPC/DPM** (through MAJCOM). In AFI 36-2135, it is **AFPC/DP3AM** (through MAJCOM). In AFI 36-2406, it is **AFPC/DPPSP** with AF/A1P concurrence. — See AFGM 2026-36-2033 vs AFI 36-1301 vs AFI 36-2109 vs AFI 36-2113 vs AFI 36-2122 vs AFI 36-2129 vs AFI 36-2135 vs AFI 36-2406 vs DAFI 31-126. This creates confusion about whether a local commander, a functional OPR, or a HAF/AFPC office holds non-tiered waiver authority for a given situation.
 
-- **"Appropriate senior level official within the command" is ambiguous.** AFI 36-1301 assigns position waiver and tenure waiver authority for non-SAE-scope key leadership positions to "the appropriate senior level official within the command" without specifying the grade, title, or organizational level (e.g., MAJCOM/CC, NAF/CC, Wing/CC). — See AFI 36-1301
+- **"Appropriate senior level official within the command" is ambiguously defined for key leadership position/tenure waivers.** AFI 36-1301 uses this phrase for approving position waivers, tenure waivers, and selection for key leadership positions not under SAE purview, but does not specify the grade, title, or organizational level (e.g., MAJCOM/CC, NAF/CC, Center/CC). — See AFI 36-1301 (multiple sections).
 
-- **Over-grade approval during rotation references multiple approval layers ambiguously.** AFI 36-2113 para 6.4.7 states the over-grade requires "a recommendation by the CCM, approval authority, WG/CC or equivalent." It is unclear whether "approval authority" is a separate role from the WG/CC, or whether the WG/CC is the approval authority, or whether the CCM, approval authority, and WG/CC must all concur. — See AFI 36-2113
+- **Overlapping selection approval authority for key leadership positions.** AFI 36-1301 states the "hiring authority retains final selection approval authority" for positions not in paragraph 1.4.4, while separately stating the "appropriate senior level official within the command" approves position and tenure waivers for the same set of positions. It is unclear whether the hiring authority and the senior level official are intended to be the same person. — See AFI 36-1301, para 1.4.5 vs 1.4.6.
 
-- **Approval authority for 8F000 SDI beyond four years and cross-SDI applications is unnamed.** AFI 36-2113 paras 2.1.13–2.1.15 state an entity "serves as the approval authority" for RegAF requests to serve beyond four years in 8F000 SDI and for cross-SDI applications, but the extracted text does not identify which specific role or office holds this authority; this likely refers to a role defined earlier in the paragraph structure (e.g., AFPC functional manager or a specific directorate). — See AFI 36-2113
+- **Approval authority for over-grade requests during rotation references multiple approvers ambiguously.** AFI 36-2113 states the over-grade requires "a recommendation by the CCM, approval authority, WG/CC or equivalent." It is unclear whether "approval authority" is a separate role from WG/CC, or if the comma-separated list means the CCM recommends and the WG/CC is the approval authority. — See AFI 36-2113, para 6.4.7.
 
-- **Competing authority for evaluation record corrections near board dates.** Both AFPC MLR office (RegAF) and ARPC/PB (ARC) can approve last-minute changes to evaluation records up to one duty day prior to a central selection board under "extreme circumstances." There is no cross-reference or deconfliction mechanism if a member has records in both systems. — See AFI 36-2406
+- **AFI 36-2113 references approval authority for RegAF requests (8F000 SDI service beyond 4 years and applications from other SDIs) but does not name the specific role in the extracted statements.** The paragraphs (2.1.13, 2.1.14) describe the function "Serves as the approval authority" but the role is defined by the parent paragraph header, which is not included. — See AFI 36-2113, paras 2.1.13–2.1.15.
 
-- **CSAF vs HAF Deputy Chief of Staff, Personnel exception authority.** AFI 36-2406 states "only the CSAF may approve exceptions" but then grants "similar authority" to the HAF Deputy Chief of Staff, Personnel for general officer management cases. The scope of "similar authority" is undefined — it is unclear whether this is full delegation or limited to specific actions. — See AFI 36-2406
+- **AFPC MLR Office vs ARPC/PB — parallel authorities for pre-board record changes with identical conditions.** Both offices can approve changes up to one duty day prior to a central selection board in "extreme circumstances," but it is not explicitly stated that AFPC handles RegAF and ARPC handles ARC, though it is implied. — See AFI 36-2406 (MLR provisions vs ARC provisions).
 
-- **"Approval authority" for criminal conviction comment waivers is undefined by specific role.** AFI 36-2406 references "the approval authority" that can waive mandatory criminal conviction comments on evaluations and states the decision is final and non-appealable, but the extracted text does not specify which organizational level or role holds this authority. — See AFI 36-2406
+- **CSAF vs HAF Deputy Chief of Staff, Personnel — overlapping exception authority.** The CSAF is the sole authority to approve exceptions to the evaluation system, but the HAF DCS/Personnel "may exercise similar authority" for general officer management cases. The scope of "similar authority" is undefined — it is unclear if this is a formal delegation or a parallel grant. — See AFI 36-2406, Exceptions.
 
-- **Proponent delegation scope is vague.** AFJI 31-304 permits the proponent to delegate exception approval authority to a "division chief within the proponent agency in the grade of colonel or the civilian equivalent," but does not define who the proponent is for specific sections or whether further re-delegation is permissible. — See AFJI 31-304
+- **DAFI 31-118 "ADDED" paragraph references an unnamed role approving meeting minutes/decision sheets.** The statement "(ADDED) Approve the meeting minutes/decision sheet and is authorized to call upon other attendees/subject matter experts as necessary" at para 3.3.5.2.2.2 does not clearly identify the role, while a separate provision assigns the same function to the SFEC Chair. It is unclear if these refer to the same body or different governance forums. — See DAFI 31-118, para 3.3.5.2.2.2 vs SFEC Chair provisions.
 
 ---
 
 # PART 3 — AUTHORITY GAPS
 
-- **8F000 SDI approval authority (AFI 36-2113, paras 2.1.13–2.1.15):** The text states an entity "serves as the approval authority" for RegAF requests to serve beyond four years in the 8F000 SDI and for applications from members in other SDIs, but the specific role/office is not identified in the extracted statements. The authority holder is likely defined in a preceding paragraph not included in this extract.
+- **No clear authority identified for who approves pre-accession religious accommodation requests.** AFGM 2026-36-2033 states "the AF will approve" such requests but does not designate a specific office, role, or decision authority responsible for adjudication. The reference to DAFI 52-201 may contain further delegation, but it is not reflected in the extracted corpus.
 
-- **Selection and approval authority for CMSAF, CCM, and Group SEL positions (AFI 36-2109):** The publication establishes that it defines selection and approval authority for these positions, but the extracted statements do not include the specific role or office designated as the selection/approval authority for each position type.
+- **No authority identified for the specific role that serves as approval authority for RegAF requests to serve beyond four years in the 8F000 SDI or for RegAF applications from members in other SDIs.** AFI 36-2113 paras 2.1.13 and 2.1.14 describe the functions but the role is defined by a parent paragraph not included in the extraction.
 
-- **Waiver authority for mandatory training requirements — military members (DAFI 31-118):** Table 6.2 is referenced for civilian waiver authority for mandatory training, and Table 6.1 is referenced for general waiver authority, but no corresponding military-specific waiver authority table or role assignment is included in the extracted statements.
+- **No clear authority for who determines or adjudicates what constitutes "military necessity" sufficient to deny religious accommodation.** AFGM 2026-36-2033 lists factors (readiness, cohesion, discipline, health, safety) but does not identify the decision-maker or adjudication process.
 
-- **Definition of "appropriate Tier waiver approval authority":** Multiple publications (AFGM 2026-36-2033, AFI 36-1301, AFI 36-2109, AFI 36-2113, AFI 36-2122, AFI 36-2129, AFI 36-2135, AFI 36-2406, DAFI 31-126) route tiered waiver requests to "the appropriate Tier waiver approval authority," but none of the extracted statements define which specific roles correspond to Tier 0, Tier 1, Tier 2, or Tier 3 waiver approval. This information is presumably governed by DAFI 33-360 but is not present in the corpus.
+- **Waiver authority for mandatory training requirements for civilians (DAFI 31-118) is referenced by table title but the actual roles and approval levels in Tables 6.1 and 6.2 are not extracted.** The functional authority chain for civilian SF training waivers is therefore incomplete in the corpus.
 
-- **Authority to approve religious accommodation at the pre-accession stage (AFGM 2026-36-2033):** The statement says "the AF will approve" pre-accession religious accommodation requests, but no specific office, role, or organizational level is identified as the decision-maker. The delegated approval authority for executing this policy is not defined in the extracted text.
+- **No authority is assigned for establishing or modifying the composition of the CCB itself.** DAFI 31-126 identifies the CCB Chairperson as the authority to approve/disapprove CCB actions, but no role is identified as responsible for constituting the CCB or appointing its chairperson.
 
-- **CCB membership and governance beyond the chairperson (DAFI 31-126):** Only the CCB Chairperson (or designated representative) is authorized to approve/disapprove CCB actions, but there is no extracted authority statement defining who appoints the CCB Chairperson or who serves as the designated representative.
+- **No authority is identified for who approves EPW personal effects exceeding the 55-pound limit.** AFJI 31-304 notes certain items are excluded from the 55-pound limit but does not identify who authorizes additional personal effects or adjudicates disputes about what qualifies.
 
-- **Authority to determine "extreme circumstances" for pre-board evaluation changes (AFI 36-2406):** Both AFPC MLR and ARPC/PB may approve changes in "extreme
+- **The "documentation and/or approval authority" for varying circumstances in AFI 36-2406 is acknowledged to vary but no specific mapping of circumstance-to-authority is provided in the extracted text.** This creates ambiguity about which authority applies in non-standard evaluation situations.
