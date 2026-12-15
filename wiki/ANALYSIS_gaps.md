@@ -6,160 +6,141 @@
 
 ## Summary
 
-This corpus represents a narrow and incomplete subset of three AFI series (2026-xxx, 31-xxx, 36-xxx), containing only 20 publications. The 36-series publications focus almost exclusively on officer/enlisted management and career development, with no coverage of broader personnel topics (compensation, benefits, leave, equal opportunity, civilian workforce management). The 31-series publications are limited to security forces operations, motor vehicle management, and physical security, with significant gaps in areas like information security, anti-terrorism, and resource protection. The 2026-series appears to contain only a single Guidance Memorandum on warrant officer reimplementation, which itself is a novel policy area. Many publications show signs of age, joint-service legacy formatting (MCO cross-references), and several key visual aids/products are inaccessible. No DoDI/DoDD references were extracted from the corpus, which is itself a significant anomaly suggesting either parsing failures or publications that lack proper implementing authority citations.
+This corpus represents a narrow and incomplete subset of three AFI series (2026-xxx, 31-xxx, 36-xxx), containing only 20 publications—many of which have truncated or unclear titles, unknown OPRs, and appear to be guidance memoranda or change incorporations rather than standalone foundational instructions. The 36-series publications cluster heavily around officer/enlisted career management (2100-block) with a single evaluation/recognition pub (36-2406) and one acquisition workforce pub (36-1301). The 31-series coverage is fragmentary, with several joint instructions (AFJI), visual aids (AFVA), and guidance memoranda but very few base-level security forces instructions. The 2026-series is represented by a single guidance memorandum on warrant officer reimplementation—a novel policy area with no visible foundational AFI beneath it. No DoDI/DoDD references were extracted from the corpus, which is itself a significant analytical gap. Overall, coverage is **thin to critically deficient** across all three series, with numerous core military functions either unaddressed or only tangentially covered.
 
 ---
 
 ## Gap Findings
 
-### Gap 1 — No DoDI/DoDD Implementing References Extracted
-**Type:** Thin DoDI Coverage / Missing Authority
-**Affected Series/Pubs:** All publications in the corpus
-**Description:** The corpus analysis returned zero DoDI or DoDD references, which is extraordinary. Every AFI is required to cite the higher-level directive it implements (per AFI 33-360 / DAFI 90-160 on publications management). This suggests one of two things: (1) the text extraction/parsing process failed to capture the "Implements" lines from publication headers, or (2) the publications in this corpus are so old or poorly formatted that they lack proper authority citations. Either way, it is impossible to assess whether DoD-level requirements are being faithfully implemented at the DAF level for any topic covered here. Key DoDIs that *should* be referenced include:
-- **DoDI 1300.17** (Religious Liberty) — typically implemented in 36-series
-- **DoDI 1320.04** (Military Officer Actions Requiring Presidential/Senate Approval) — relevant to AFI 36-2135
-- **DoDI 1320.14** (Commissioned Officer Promotion Program) — relevant to AFI 36-2406
-- **DoDI 1315.07** (Military Personnel Assignments) — relevant to AFI 36-2122
-- **DoDI 5200.08** (Security of DoD Installations) — relevant to DAFI 31-118, AFPD 31-1
-- **DoDI 6055.04** (DoD Traffic Safety Program) — relevant to DAFI 31-218
-**Recommended Action:** Re-extract all publication headers to capture "Implements," "Prescribes," and "Certified by" references. Conduct a manual review of each publication's authority chain.
-
----
-
-### Gap 2 — Warrant Officer Reimplementation Without Supporting Personnel Infrastructure
-**Type:** Missing Authority / Series Gap
-**Affected Series/Pubs:** AFGM 2026-36-2033; AFI 36-2109; AFI 36-2112; AFI 36-2135; AFI 36-2406
-**Description:** AFGM 2026-36-2033 ("Reimplementing Warrant Officers") represents a major policy initiative. However, the supporting 36-series personnel management publications in this corpus — covering enlisted career management (AFI 36-2109, AFI 36-2112), officer evaluations (AFI 36-2406), and assignment actions (AFI 36-2135) — were written in an era without warrant officers. There is no evidence in this corpus of:
-- A warrant officer promotion system AFI
-- A warrant officer professional military education (PME) framework
-- Warrant officer assignment and utilization policies
-- Integration of warrant officer grades into the evaluation/OPR system (AFI 36-2406)
-- Warrant officer accession, training pipeline, and initial skills management policies
-- Warrant officer First Sergeant or senior enlisted advisor equivalency guidance
-The AFGM's OPR is listed as "Unknown," raising additional concerns about institutional ownership.
-**Recommended Action:** Identify all 36-series publications requiring amendment to incorporate warrant officer policies. Establish a cross-functional OPR for warrant officer personnel management. Verify AFGM 2026-36-2033 has a designated OPR and an AFI development timeline (AFGMs are temporary by nature, typically expiring within 1 year).
-
----
-
-### Gap 3 — 36-Series: Absence of Compensation, Benefits, Leave, and Civilian Personnel Policies
-**Type:** Series Gap
-**Affected Series/Pubs:** AFI 36-series (entire corpus)
-**Description:** The AFI 36-series covers the full breadth of military and civilian personnel management. This corpus contains only publications related to career development, assignments, and enlisted/officer management. Even accounting for this being a subset, the following critical 36-series topic areas have zero representation:
-- **Compensation and entitlements** (36-26xx range)
-- **Leave and pass** (AFI 36-3003 or equivalent)
-- **Retirement and separation** (36-31xx, 36-32xx)
-- **Equal opportunity, diversity, and inclusion** (36-27xx)
-- **Civilian personnel management** (36-1xxx broader set — only AFI 36-1301 on acquisition workforce is present)
-- **Casualty services** (AFI 36-3002)
-- **Awards and decorations** (AFI 36-2803, 36-2805)
-- **Fitness program** (DAFI 36-2905)
-- **Professional Military Education** (AFI 36-2301 or current equivalent)
-**Recommended Action:** Expand corpus to include all active 36-series publications for a comprehensive gap analysis. Prioritize areas where DoDI implementation is mandatory.
-
----
-
-### Gap 4 — 31-Series: Missing Anti-Terrorism, Information Security, and Resource Protection Policies
-**Type:** Series Gap
-**Affected Series/Pubs:** AFI/DAFI 31-series
-**Description:** The 31-series encompasses security forces, integrated defense, law enforcement, corrections, and force protection. This corpus includes only:
-- AFPD 31-1 (Integrated Defense — policy directive only)
-- DAFI 31-118 (Security — AFGM only, partial title)
-- DAFI 31-126 (DoD Military — AFGM only, likely working dog or military police related)
-- DAFI 31-218 (Motor Vehicle — AFGM only)
-- AFI 31-213 (MCO 1620.2D — joint pub, likely Armed Forces Disciplinary Control Boards)
-- AFJI 31-304 (MCO 3461.1 — joint pub, likely Interservice Responsibilities for Explosive Ordnance Disposal)
-- AFVA 31-106, AFVA 31-107 (visual aids — inaccessible)
-
-**Missing topic areas include:**
-- **Integrated Defense / Installation Security Plans** (DAFI 31-101)
-- **Anti-terrorism / Force Protection** (AFI 10-245 or 31-series equivalents)
-- **Law Enforcement Operations** (DAFI 31-115 or similar)
-- **Corrections and Confinement** (AFI 31-105 or similar)
-- **Resource Protection / Priority Resources** (AFI 31-101 subcategories)
-- **Security Forces Training and Standards** (DAFI 36-2646 or 31-series)
-- **Use of Force** (DAFI 31-117 or equivalent)
-- **Pass and Identification / Access Control** (beyond DAFI 31-118 AFGM)
-
-**Recommended Action:** Obtain full 31-series publication list from AF e-Publishing. Assess whether AFPD 31-1 is current and whether its subordinate AFIs fully implement DoD-level force protection and law enforcement requirements.
-
----
-
-### Gap 5 — Joint Publications with Outdated Cross-Service References
-**Type:** Expired/Superseded References
-**Affected Series/Pubs:** AFI 31-213 (titled "MCO 1620.2D"); AFJI 31-304 (titled "MCO 3461.1")
-**Description:** Two publications in the 31-series carry Marine Corps Order (MCO) numbers as their titles, indicating they are joint-service instructions. The "AFJI" prefix on 31-304 is itself a legacy designation (Air Force Joint Instruction) that has not been used for new publications in decades. Key concerns:
-- **MCO 1620.2D** (Disciplinary Control Boards) — the "D" revision suffix and cross-service nature suggest this publication may predate current DoD guidance on installation commander authority. The current DoD standard is likely governed by updated DoDI 1325.02 or similar.
-- **MCO 3461.1** (Explosive Ordnance Disposal) — EOD interservice responsibilities have been significantly restructured under Joint Publication 3-15.1 and DoDI updates. An AFJI-designated publication strongly suggests this has not been reviewed against current joint doctrine.
-- Neither publication lists a known OPR, compounding the risk that no office is tracking currency.
-**Recommended Action:** Verify both publications against the current DoD Issuances website (www.esd.whs.mil) for supersession. Coordinate with USMC counterparts to determine if these joint pubs remain active or have been replaced by CJCSI, JP, or updated DoDI guidance. If superseded, initiate rescission actions.
-
----
-
-### Gap 6 — Multiple Publications Governed Only by AFGMs Without Base Instructions
-**Type:** Missing Authority / Thin Coverage
-**Affected Series/Pubs:** DAFI 31-118, DAFI 31-126, DAFI 31-218, AFGM 2026-36-2033
-**Description:** Four publications in this corpus are Air Force Guidance Memoranda (AFGMs) rather than full instructions. AFGMs are interim policy changes that typically expire within 180 days to 1 year (per DAFI 90-160). Their presence in an audit corpus without the underlying base instruction raises concerns:
-- **DAFI 31-118 AFGM** — the base DAFI 31-118 text is not in this corpus, so the AFGM's changes cannot be evaluated in context
-- **DAFI 31-126 AFGM** — same issue; the partial title suggests it involves DoD Military Working Dogs or Military Police, but the base instruction is absent
-- **DAFI 31-218 AFGM** — the partial title references "Motor" (likely Motor Vehicle Traffic Supervision), but the base instruction is absent
-- **AFGM 2026-36-2033** — this AFGM uses an unusual numbering scheme (2026-series) and covers warrant officer reimplementation; no underlying AFI exists yet for this entirely new policy area
-
-If any of these AFGMs have expired without incorporation into their base instructions, the policy changes they directed may have lapsed, creating regulatory voids.
-**Recommended Action:** Verify expiration dates for all AFGMs. Obtain base instructions (DAFI 31-118, 31-126, 31-218) for review. For AFGM 2026-36-2033, confirm whether a full AFI is under development and on timeline.
-
----
-
-### Gap 7 — AFI 36-2113 (The First Sergeant) — Incomplete OPR and Potential Scope Limitation
+### Gap 1 — Warrant Officer Program: No Foundational AFI
 **Type:** Missing Authority
-**Affected Series/Pubs:** AFI 36-2113
-**Description:** AFI 36-2113, "The First Sergeant," lists its OPR simply as "HQ" — an incomplete designation that does not identify a specific directorate or office symbol (should be something like "AF/A1S" or "AF/CCC"). This raises governance concerns:
-- No clearly accountable office for maintaining the publication
-- Risk that the publication has become orphaned in reorganizations
-- With warrant officer reimplementation (AFGM 2026-36-2033), the First Sergeant's role relative to new warrant officer grades needs to be explicitly addressed, and no OPR can be tasked without proper identification
-**Recommended Action:** Identify the correct OPR through AF/A1 or the CMSAF's office (AF/CCC, which owns AFI 36-2109). Update the publication record on AF e-Publishing. Assess whether AFI 36-2113 needs revision to account for warrant officer integration.
+**Affected Series/Pubs:** AFGM 2026-36-2033
+**Description:** The corpus contains a single Air Force Guidance Memorandum "Reimplementing Warrant Officers," but there is no underlying AFI or DAFI establishing the warrant officer program's authority, grade structure, appointment procedures, career management, promotion criteria, or training pipeline. AFGMs are temporary policy instruments (typically valid for 180 days) that modify or supplement existing instructions. The absence of a base instruction means this AFGM is either modifying a publication not in the corpus, or the foundational policy has not yet been published. Given that the Air Force eliminated warrant officers in 1959 and this represents a historic policy reversal, the absence of a comprehensive foundational instruction is a critical gap.
+**Recommended Action:** Confirm whether a base AFI 36-20XX or DAFI governing the warrant officer program has been published or is in staffing. If not, prioritize development of a comprehensive instruction covering appointment authority, grade/rank structure, occupational specialties, training requirements, promotion/retention, and integration with existing officer and enlisted career management frameworks. Ensure the AFGM's expiration date is tracked.
 
----
-
-### Gap 8 — AFI 36-2129 — Title Reflects URL, Not Policy Content
-**Type:** Expired/Superseded References
-**Affected Series/Pubs:** AFI 36-2129
-**Description:** AFI 36-2129's extracted title is "www.e-publishing.af.mil." — clearly a parsing artifact, but it may also indicate that the publication's metadata on e-Publishing is corrupted or that the document header is malformed. The OPR (AF/A4LX — Logistics Readiness, Expeditionary Support) suggests this publication addresses logistics-related enlisted or officer utilization, possibly "Logistics Readiness (LR) Officer/Enlisted Special Experience Identifier (SEI) Management" or similar. Without a clear title, the policy scope cannot be determined, and any gap analysis of its content is impossible.
-**Recommended Action:** Retrieve the actual publication and verify its title, currency, and content. Confirm it has not been superseded or incorporated into another DAFI.
-
----
-
-### Gap 9 — AFH 36-2647 Title Anomaly and PME/Training Coverage
+### Gap 2 — Officer Accessions, Commissioning Sources, and Pre-Commissioning Programs
 **Type:** Series Gap
-**Affected Series/Pubs:** AFH 36-2647
-**Description:** AFH 36-2647 is listed with the title "Incorporating Change 1, 8 JULY 2025" — again a parsing artifact showing the change notice rather than the actual handbook title. The OPR (AETC/A3J) indicates this is an Air Education and Training Command product, likely related to aircrew or training management (possibly the "Trainer Development Guide" or similar competency-based training handbook). As a handbook (AFH), it provides guidance rather than directive policy. The corpus contains no AFI directly governing:
-- Formal training and technical school policies
-- Professional Military Education (PME) requirements and eligibility
-- Aircrew training and standardization (beyond this single handbook)
-**Recommended Action:** Verify the actual title and scope of AFH 36-2647. Assess whether companion AFIs (e.g., DAFI 36-2670 on Total Force Development, AFI 36-2651 on Air Force Training Program) are in force and current.
+**Affected Series/Pubs:** AFI 36-2xxx series
+**Description:** The 36-21xx block in this corpus covers interservice transfers (36-2122), enlisted career management (36-2112), First Sergeant duties (36-2113), and a few other niche topics, but there are no publications addressing officer accessions and commissioning programs (typically covered by AFI 36-2005, 36-2011, 36-2013, 36-2014 for OTS, ROTC, USAFA, and direct commissions). These are foundational to the Air Force's officer production pipeline.
+**Recommended Action:** Verify that current editions of AFI 36-2005 (Cadet and Trainee Programs), AFI 36-2011 (USAFA), AFI 36-2013 (Officer Training), and AFI 36-2014 (Commissioning Education Program) exist and are current. Include them in follow-on analysis.
 
----
+### Gap 3 — Officer and Enlisted Promotion/Demotion Policy
+**Type:** Series Gap
+**Affected Series/Pubs:** AFI 36-2xxx series
+**Description:** The corpus contains AFI 36-2406 (likely Officer and Enlisted Evaluation Systems based on its traditional number), but there is no coverage of promotion board procedures, promotion criteria, selective continuation, or demotion/grade reduction policies. These are typically found in AFI 36-2501 (Officer Promotions and Selective Continuation), AFI 36-2502 (Enlisted Airman Promotion/Demotion Programs), and AFI 36-2504 (Officer Promotion, Continuation, and Selective Early Removal in the Reserve). These represent core personnel management functions.
+**Recommended Action:** Confirm current editions of promotion/demotion AFIs are active and include in the corpus for comprehensive review.
 
-### Gap 10 — AFI 36-1301 (Acquisition Key Leadership Positions) — Narrow Civilian Workforce Coverage
+### Gap 4 — Enlisted Force Development and Professional Military Education (PME)
+**Type:** Series Gap
+**Affected Series/Pubs:** AFI 36-2xxx series
+**Description:** While AFH 36-2647 (a handbook, OPR: AETC/A3J) appears to address some training/education function (title truncated to change incorporation notice), there is no AFI governing enlisted Professional Military Education (typically AFI 36-2301 or DAFI 36-2670), Developmental Education, or the broader Enlisted Force Development framework. AFI 36-2109 (OPR: AF/CCC) may touch on Chief Enlisted Manager programs, but its scope appears limited.
+**Recommended Action:** Include DAFI 36-2670 (Total Force Development) and related PME instructions in the corpus. Confirm AFH 36-2647's full scope and whether it adequately implements higher-level education and training requirements.
+
+### Gap 5 — Military Justice, Discipline, and Adverse Actions
+**Type:** Series Gap
+**Affected Series/Pubs:** AFI 36-xxx, AFI 31-xxx
+**Description:** Neither series in this corpus addresses military justice administration, non-judicial punishment (Article 15), administrative discharge procedures, or adverse personnel actions. While some of these topics fall under the AFI 51-series (Legal), the 36-series typically contains instructions on administrative separations (AFI 36-3206, 36-3207, 36-3208, 36-3209) and the 31-series intersects with confinement and corrections (AFI 31-105). None of these appear in the corpus.
+**Recommended Action:** Include administrative separation instructions and AFI 31-105 (Corrections System) in follow-on analysis. Verify these publications are current and not expired.
+
+### Gap 6 — Security Forces Core Operations (Integrated Defense, Law Enforcement, Weapons)
+**Type:** Series Gap / Missing Authority
+**Affected Series/Pubs:** AFI/DAFI 31-xxx series
+**Description:** The 31-series in this corpus is severely underrepresented. The publications present include:
+- **AFPD 31-1** (policy directive — sets broad policy but not procedures)
+- **DAFI 31-118** (Security — likely security forces standards, but only a DAGM supplement)
+- **DAFI 31-126** (DoD Military — likely working dog or police services, only a DAGM)
+- **DAFI 31-218** (Motor — likely motor vehicle traffic supervision, only a DAGM)
+- **AFI 31-213** (titled "MCO 1620.2D" — a Marine Corps Order number, suggesting this is a joint armed forces disciplinary control board instruction)
+- **AFJI 31-304** (titled "MCO 3461.1" — another joint instruction, likely related to interservice responsibilities)
+- **AFVA 31-106 and 31-107** (visual aids — not substantive policy)
+
+Critically absent are core security forces instructions such as:
+- **DAFI 31-101** (Integrated Defense)
+- **AFI 31-117** (Arming and Use of Force)
+- **DAFI 31-115** (Security Forces Law Enforcement)
+
+These represent the operational backbone of the Security Forces career field and cover installation defense, response to threats, law enforcement procedures, and use-of-force continuum.
+**Recommended Action:** Obtain and analyze DAFI 31-101, AFI/DAFI 31-117, DAFI 31-115, and DAFI 31-121 (Military Working Dog Program) at minimum. These are essential for assessing 31-series completeness.
+
+### Gap 7 — Joint/Multi-Service Publications with Unclear Currency
+**Type:** Expired/Superseded References
+**Affected Series/Pubs:** AFI 31-213 ("MCO 1620.2D"), AFJI 31-304 ("MCO 3461.1")
+**Description:** Two publications in the 31-series carry Marine Corps Order (MCO) numbers as their titles, indicating they are joint-service publications. The "AFJI" prefix on 31-304 is a legacy designation (Air Force Joint Instruction) that has largely been superseded by the DoDI/DoDM framework or by DAFI-equivalent publications. The use of this prefix raises concerns that these instructions may be outdated or superseded. AFI 31-213 similarly may reference a governance structure (Armed Forces Disciplinary Control Boards) that has been updated at the DoD level.
+**Recommended Action:** Verify the currency of AFJI 31-304 and AFI 31-213 against current DoD issuances. Confirm whether these have been superseded by DoDI 1325.02 or other directives. If superseded, initiate rescission or update actions.
+
+### Gap 8 — No DoDI/DoDD Traceability
+**Type:** Thin DoDI Coverage
+**Affected Series/Pubs:** Entire corpus
+**Description:** The extraction process found **zero** DoDI or DoDD references in the corpus. This is highly anomalous—virtually every AFI implements or references at least one DoD-level issuance. This suggests either (a) the text extraction/parsing failed to capture "Implements" header blocks, (b) the publications in the corpus are fragmentary (many are guidance memoranda or change incorporations rather than full instructions), or (c) the corpus documents genuinely lack proper DoD directive traceability. In any case, it is impossible to assess whether DoD-level requirements are being adequately flowed down to Air Force policy.
+**Recommended Action:** Re-extract full text from base AFIs (not just change incorporations or AFGMs) and specifically parse the "COMPLIANCE WITH THIS PUBLICATION IS MANDATORY" header block and the "Implements" field. Conduct a DoDI-to-AFI mapping for each series.
+
+### Gap 9 — Acquisition Workforce Management Breadth
 **Type:** Series Gap
 **Affected Series/Pubs:** AFI 36-1301
-**Description:** AFI 36-1301, "Management of Acquisition Key [Leadership Positions]" (OPR: SAF/AQH), is the only publication in this corpus addressing civilian workforce management, and it covers only the narrow niche of acquisition workforce key leadership positions. The 36-13xx range should address broader civilian personnel topics including:
-- Civilian hiring authorities and merit system principles
-- Civilian performance management (36-1001 or equivalent)
-- Civilian leave and benefits administration
-- Labor-management relations
-- Civilian discipline and adverse actions
-- Civilian reduction-in-force (RIF) procedures
-**Recommended Action:** This gap may be partially addressed by publications outside this corpus or by OPM-level regulations implemented through DoDI 1400-series. Confirm coverage by cross-referencing the full 36-1xxx publication list.
+**Description:** AFI 36-1301 (Management of Acquisition Key [Leadership Positions], OPR: SAF/AQH) addresses a specific slice of acquisition workforce management. However, the broader acquisition workforce framework—including certification, continuous learning, career development, and position categorization as required by the Defense Acquisition Workforce Improvement Act (DAWIA) and DoDI 5000.66—is not visibly covered in this corpus. These topics are typically addressed in companion instructions.
+**Recommended Action:** Verify coverage of DAWIA requirements across the 36-series, potentially in AFI 36-1302 or other acquisition workforce instructions. Ensure DoDI 5000.66 implementation is traceable.
+
+### Gap 10 — Personnel Records, Assignments, and Benefits
+**Type:** Series Gap
+**Affected Series/Pubs:** AFI 36-xxx series
+**Description:** The 36-series is the Air Force's primary personnel management series, yet this corpus contains no publications addressing:
+- **Assignments** (AFI 36-2110 is present in a truncated form as 36-2109, but assignment policy is a separate instruction)
+- **Personnel records management** (AFI 36-2608, Military Personnel Records Systems)
+- **Leave and passes** (DAFI 36-3003)
+- **Casualty services** (AFI 36-3002)
+- **Retirement and separation** (AFI 36-3203, 36-3212)
+- **Compensation and entitlements** (typically 36-3xxx block)
+
+These are high-volume, high-impact policy areas affecting every Airman and Guardian.
+**Recommended Action:** Expand corpus to include the 36-3xxx block and core 36-2xxx assignment/records instructions.
 
 ---
 
 ## DoDI Coverage Assessment
 
-| Expected DoDI | Topic | Likely Implementing AFI | Coverage Assessment |
-|---|---|---|---|
-| DoDI 1300.17 | Religious Liberty in the Military Services | Not in corpus | **NOT ASSESSED** — no AFI in corpus addresses this |
-| DoDI 1310.02 | Appointing Commissioned Officers | AFI 36-2135 (likely) | **UNCLEAR** — AFI 36-2135 title shows only change notice; cannot verify implementation depth |
-| DoDI 1315.07 | Military Personnel Assignments | AFI 36-2122 | **UNCLEAR** — only interservice transfer assignments appear covered |
-| DoDI 1320.04 | Military Officer Actions Requiring POTUS/Senate | AFI 36-2406 (likely) | **UNCLEAR** — promotion-related, but cannot verify scope without text analysis |
-| DoDI 1320.14 | Commissioned Officer Promotion Program | AFI 36-2406 | **UNCLEAR** — same as above |
-| DoDI 1322.10 | Policy on Graduate Education for Military Officers | Not
+| DoDI/DoDD | Referenced By | Coverage Assessment |
+|-----------|--------------|---------------------|
+| *(None extracted)* | N/A | **CRITICAL GAP** — Zero DoD directive references were captured from the corpus. This is almost certainly an extraction artifact compounded by the corpus consisting largely of AFGMs and change incorporations rather than full base publications. No DoDI coverage assessment is possible. |
+
+**Key DoDIs expected but not traced:**
+
+| Expected DoDI | Expected Implementing AFI | Status |
+|---------------|--------------------------|--------|
+| DoDI 5000.66 (Defense Acquisition Workforce) | AFI 36-1301 and companions | **Unknown — not extracted** |
+| DoDI 1315.07 (Military Personnel Assignments) | AFI 36-2110 family | **Not in corpus** |
+| DoDI 1320.04 (Military Officer Actions) | AFI 36-2501 family | **Not in corpus** |
+| DoDI 1320.14 (Enlisted Promotions) | AFI 36-2502 | **Not in corpus** |
+| DoDI 1325.02 (Disciplinary Control Boards) | AFI 31-213 | **Unclear — pub title shows MCO not DoDI** |
+| DoDI 5525.14/15 (Law Enforcement) | DAFI 31-115 family | **Not in corpus** |
+| DoDI 5200.08 (Installation Security) | DAFI 31-101 family | **Not in corpus** |
+
+---
+
+## Confirmed Inaccessible Publications
+
+| Publication | Nature of Inaccessibility | Policy Impact Assessment |
+|-------------|--------------------------|------------------------|
+| **AFVA 31-106** | Near-empty text (171 chars, 1 page) | **Low-moderate.** Visual aids are supplementary products (posters, placards) rather than substantive policy. However, if this visual aid communicates use-of-force rules or security procedures, its content matters for operational compliance. Verify whether it supports DAFI 31-117 or 31-118. |
+| **AFVA 31-107** | Physical product — not digitally available | **Low.** Likely a physical poster or display item. Same caveats as above regarding operational significance. |
+| **RESTRICTED_ACCESS** | Controlled distribution | **Unknown — potentially significant.** Restricted-access AFIs in the 31-series often cover sensitive security operations, force protection, anti-terrorism, or nuclear security. Without knowing the publication number and topic, the gap cannot be sized. This warrants follow-up with the controlling OPR. |
+| **STOCKED_AND_ISSUED** | Contact OPR for physical copy | **Unknown — potentially significant.** Same concern as restricted access. May contain COMSEC, OPSEC, or physical security procedures. Follow up with OPR. |
+
+---
+
+## Notes
+
+### Caveats
+1. **Corpus is a small subset.** With only 20 publications across three series that collectively contain hundreds of active AFIs, this analysis can identify gaps *within the corpus* but cannot definitively state that a gap exists in Air Force policy writ large. Many identified "gaps" may be covered by publications simply not included in this dataset.
+
+2. **Truncated metadata.** Many publication titles are incomplete (e.g., "Incorporating Change 1, 8 JULY 2025" for AFH 36-2647; "www.e-publishing.af.mil" for AFI 36-2129). This suggests text extraction captured header/footer artifacts rather than actual titles, degrading analytical confidence.
+
+3. **AFGMs and Change Incorporations dominate.** A significant portion of the corpus consists of Air Force Guidance Memoranda or change incorporation notices rather than full base instructions. These are delta documents that only make sense in context of their parent publication. Analysis of requirements coverage is unreliable without the base text.
+
+4. **Unknown OPRs.** Six publications have "Unknown" OPRs, complicating accountability mapping and preventing identification of organizational gaps in policy ownership.
+
+5. **Novel policy (Warrant Officers).** AFGM 2026-36-2033 represents a potentially transformative policy change. Its placement in a "2026" series prefix is unusual and may indicate an interim numbering scheme. This warrants dedicated tracking as the policy matures from AFGM to permanent instruction.
+
+### Recommended Follow-On Analysis
+- **Priority 1:** Obtain full base publications for all AFGMs and change incorporations in the corpus; re-extract DoDI/DoDD implementing references.
+- **Priority 2:** Expand the 31-series corpus to include DAFI 31-101, 31-115, 31-117, and 31-121 at minimum.
+- **Priority 3:** Expand the 36-series corpus

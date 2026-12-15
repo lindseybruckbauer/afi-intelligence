@@ -1,6 +1,6 @@
 # AFI Policy Intelligence — 36-Series Corpus
 
-*20 publications ingested · last updated 07 December 2026*
+*20 publications ingested · last updated 15 December 2026*
 
 ---
 
